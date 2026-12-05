@@ -130,8 +130,8 @@
      "cat": "Combos",
      "items": [
       {
-       "n": "Combo individual ala",
-       "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
+       "n": "Combo individual muslo",
+       "d": "175 g de papa a la francesa + 1 muslo de pollo broaster completa + miel + tomate",
        "p": 8000,
        "old": 9000,
        "img": "img/combo-individual-ala.jpg",
@@ -140,8 +140,8 @@
        "options": []
       },
       {
-       "n": "Combo individual muslo",
-       "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
+       "n": "Combo individual ala",
+       "d": "175 g de papa a la francesa + 1 ala de pollo broaster + miel + tomate",
        "p": 8000,
        "old": 0,
        "img": "img/combo-individual-muslo.jpg",
@@ -154,7 +154,7 @@
        "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
        "p": 9900,
        "old": 0,
-       "img": "img/combo-individual-contramuslo.jpg",
+       "img": "img/combo-individual-contramuslo-mxao4td40.jpg",
        "soldout": false,
        "hide": false,
        "options": []
@@ -174,7 +174,7 @@
        "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
        "p": 13500,
        "old": 0,
-       "img": "img/combo-pareja-alas.jpg",
+       "img": "img/combo-pareja-alas-mxao4td61.jpg",
        "soldout": false,
        "hide": false,
        "options": []
@@ -184,10 +184,39 @@
        "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
        "p": 13500,
        "old": 0,
-       "img": "img/combo-pareja-muslos.jpg",
+       "img": "img/combo-pareja-muslos-mxao4td72.jpg",
        "soldout": false,
        "hide": false,
-       "options": []
+       "options": [
+        {
+         "name": "Presa extra",
+         "type": "multi",
+         "required": true,
+         "choices": [
+          {
+           "n": "Muslo",
+           "extra": 4200,
+           "soldout": false
+          },
+          {
+           "n": "Ala",
+           "extra": 4700,
+           "soldout": false
+          },
+          {
+           "n": "Contramuslo",
+           "extra": 5900,
+           "soldout": false
+          },
+          {
+           "n": "Pechu",
+           "extra": 0,
+           "soldout": false
+          }
+         ],
+         "max": 5
+        }
+       ]
       },
       {
        "n": "Combo pareja muslo y ala",
@@ -310,22 +339,6 @@
          ]
         }
        ]
-      }
-     ],
-     "options": []
-    },
-    {
-     "cat": "Adiciones",
-     "items": [
-      {
-       "n": "Porción de papas a la francesa",
-       "d": "200 g de papas a la francesa",
-       "p": 4000,
-       "old": 0,
-       "img": "img/porcion-de-papas-a-la-francesa.jpg",
-       "soldout": false,
-       "hide": false,
-       "options": []
       }
      ],
      "options": []
@@ -493,6 +506,22 @@
       }
      ],
      "options": []
+    },
+    {
+     "cat": "Adiciones",
+     "items": [
+      {
+       "n": "Porción de papas a la francesa",
+       "d": "200 g de papas a la francesa",
+       "p": 4000,
+       "old": 0,
+       "img": "img/porcion-de-papas-a-la-francesa.jpg",
+       "soldout": false,
+       "hide": false,
+       "options": []
+      }
+     ],
+     "options": []
     }
    ]
   }
@@ -502,8 +531,8 @@
    "cat": "Combos",
    "items": [
     {
-     "n": "Combo individual ala",
-     "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
+     "n": "Combo individual muslo",
+     "d": "175 g de papa a la francesa + 1 muslo de pollo broaster completa + miel + tomate",
      "p": 8000,
      "old": 9000,
      "img": "img/combo-individual-ala.jpg",
@@ -512,8 +541,8 @@
      "options": []
     },
     {
-     "n": "Combo individual muslo",
-     "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
+     "n": "Combo individual ala",
+     "d": "175 g de papa a la francesa + 1 ala de pollo broaster + miel + tomate",
      "p": 8000,
      "old": 0,
      "img": "img/combo-individual-muslo.jpg",
@@ -526,7 +555,7 @@
      "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
      "p": 9900,
      "old": 0,
-     "img": "img/combo-individual-contramuslo.jpg",
+     "img": "img/combo-individual-contramuslo-mxao4td40.jpg",
      "soldout": false,
      "hide": false,
      "options": []
@@ -546,7 +575,7 @@
      "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
      "p": 13500,
      "old": 0,
-     "img": "img/combo-pareja-alas.jpg",
+     "img": "img/combo-pareja-alas-mxao4td61.jpg",
      "soldout": false,
      "hide": false,
      "options": []
@@ -556,10 +585,39 @@
      "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
      "p": 13500,
      "old": 0,
-     "img": "img/combo-pareja-muslos.jpg",
+     "img": "img/combo-pareja-muslos-mxao4td72.jpg",
      "soldout": false,
      "hide": false,
-     "options": []
+     "options": [
+      {
+       "name": "Presa extra",
+       "type": "multi",
+       "required": true,
+       "choices": [
+        {
+         "n": "Muslo",
+         "extra": 4200,
+         "soldout": false
+        },
+        {
+         "n": "Ala",
+         "extra": 4700,
+         "soldout": false
+        },
+        {
+         "n": "Contramuslo",
+         "extra": 5900,
+         "soldout": false
+        },
+        {
+         "n": "Pechu",
+         "extra": 0,
+         "soldout": false
+        }
+       ],
+       "max": 5
+      }
+     ]
     },
     {
      "n": "Combo pareja muslo y ala",
@@ -682,22 +740,6 @@
        ]
       }
      ]
-    }
-   ],
-   "options": []
-  },
-  {
-   "cat": "Adiciones",
-   "items": [
-    {
-     "n": "Porción de papas a la francesa",
-     "d": "200 g de papas a la francesa",
-     "p": 4000,
-     "old": 0,
-     "img": "img/porcion-de-papas-a-la-francesa.jpg",
-     "soldout": false,
-     "hide": false,
-     "options": []
     }
    ],
    "options": []
@@ -862,6 +904,22 @@
        ]
       }
      ]
+    }
+   ],
+   "options": []
+  },
+  {
+   "cat": "Adiciones",
+   "items": [
+    {
+     "n": "Porción de papas a la francesa",
+     "d": "200 g de papas a la francesa",
+     "p": 4000,
+     "old": 0,
+     "img": "img/porcion-de-papas-a-la-francesa.jpg",
+     "soldout": false,
+     "hide": false,
+     "options": []
     }
    ],
    "options": []
