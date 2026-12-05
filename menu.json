@@ -220,7 +220,7 @@
         {
          "name": "Presa extra",
          "type": "multi",
-         "required": true,
+         "required": false,
          "choices": [
           {
            "n": "Muslo",
@@ -650,7 +650,7 @@
       {
        "name": "Presa extra",
        "type": "multi",
-       "required": true,
+       "required": false,
        "choices": [
         {
          "n": "Muslo",
