@@ -338,7 +338,7 @@
        "d": "Elige tu sabor",
        "p": 5000,
        "old": 0,
-       "img": "",
+       "img": "img/postobon-1-litro-mxanv55s0.jpg",
        "soldout": false,
        "hide": false,
        "options": [
@@ -366,12 +366,12 @@
            "soldout": false
           },
           {
-           "n": "Piña",
+           "n": "Colombiana",
            "extra": 0,
            "soldout": false
           },
           {
-           "n": "Colombiana",
+           "n": "Pepsi",
            "extra": 0,
            "soldout": false
           }
@@ -380,30 +380,27 @@
        ]
       },
       {
-       "n": "Coca-Cola 1,5 litros",
+       "n": "Agua botella",
        "d": "",
-       "p": 7000,
+       "p": 1200,
        "old": 0,
-       "img": "",
+       "img": "img/agua-botella-mxanv55v1.jpg",
        "soldout": false,
        "hide": false,
        "options": [
         {
-         "id": "tipo",
-         "name": "Tipo",
+         "name": "Tamaño",
          "type": "single",
          "required": true,
-         "min": 1,
-         "max": 1,
          "choices": [
           {
-           "n": "Original",
+           "n": "Pequeño",
            "extra": 0,
            "soldout": false
           },
           {
-           "n": "Zero",
-           "extra": 0,
+           "n": "Mediano",
+           "extra": 800,
            "soldout": false
           }
          ]
@@ -413,9 +410,9 @@
       {
        "n": "Jugo Hit 500 ml",
        "d": "",
-       "p": 3500,
+       "p": 4000,
        "old": 0,
-       "img": "",
+       "img": "img/jugo-hit-500-ml-mxanv55w2.jpg",
        "soldout": false,
        "hide": false,
        "options": [
@@ -438,7 +435,12 @@
            "soldout": false
           },
           {
-           "n": "Lulo",
+           "n": "Tropical",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Piña naranja",
            "extra": 0,
            "soldout": false
           }
@@ -447,14 +449,47 @@
        ]
       },
       {
-       "n": "Agua 600 ml",
+       "n": "Postobon 250ml",
        "d": "",
        "p": 2000,
        "old": 0,
-       "img": "",
+       "img": "img/postobon-250ml-mxanv55x3.jpg",
        "soldout": false,
        "hide": false,
-       "options": []
+       "options": [
+        {
+         "name": "Sabor",
+         "type": "single",
+         "required": true,
+         "choices": [
+          {
+           "n": "Manzana",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Uva",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Naranja",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Colombiana",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Pepsi",
+           "extra": 0,
+           "soldout": false
+          }
+         ]
+        }
+       ]
       }
      ],
      "options": []
@@ -675,7 +710,7 @@
      "d": "Elige tu sabor",
      "p": 5000,
      "old": 0,
-     "img": "",
+     "img": "img/postobon-1-litro-mxanv55s0.jpg",
      "soldout": false,
      "hide": false,
      "options": [
@@ -703,12 +738,12 @@
          "soldout": false
         },
         {
-         "n": "Piña",
+         "n": "Colombiana",
          "extra": 0,
          "soldout": false
         },
         {
-         "n": "Colombiana",
+         "n": "Pepsi",
          "extra": 0,
          "soldout": false
         }
@@ -717,30 +752,27 @@
      ]
     },
     {
-     "n": "Coca-Cola 1,5 litros",
+     "n": "Agua botella",
      "d": "",
-     "p": 7000,
+     "p": 1200,
      "old": 0,
-     "img": "",
+     "img": "img/agua-botella-mxanv55v1.jpg",
      "soldout": false,
      "hide": false,
      "options": [
       {
-       "id": "tipo",
-       "name": "Tipo",
+       "name": "Tamaño",
        "type": "single",
        "required": true,
-       "min": 1,
-       "max": 1,
        "choices": [
         {
-         "n": "Original",
+         "n": "Pequeño",
          "extra": 0,
          "soldout": false
         },
         {
-         "n": "Zero",
-         "extra": 0,
+         "n": "Mediano",
+         "extra": 800,
          "soldout": false
         }
        ]
@@ -750,9 +782,9 @@
     {
      "n": "Jugo Hit 500 ml",
      "d": "",
-     "p": 3500,
+     "p": 4000,
      "old": 0,
-     "img": "",
+     "img": "img/jugo-hit-500-ml-mxanv55w2.jpg",
      "soldout": false,
      "hide": false,
      "options": [
@@ -775,7 +807,12 @@
          "soldout": false
         },
         {
-         "n": "Lulo",
+         "n": "Tropical",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Piña naranja",
          "extra": 0,
          "soldout": false
         }
@@ -784,14 +821,47 @@
      ]
     },
     {
-     "n": "Agua 600 ml",
+     "n": "Postobon 250ml",
      "d": "",
      "p": 2000,
      "old": 0,
-     "img": "",
+     "img": "img/postobon-250ml-mxanv55x3.jpg",
      "soldout": false,
      "hide": false,
-     "options": []
+     "options": [
+      {
+       "name": "Sabor",
+       "type": "single",
+       "required": true,
+       "choices": [
+        {
+         "n": "Manzana",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Uva",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Naranja",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Colombiana",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Pepsi",
+         "extra": 0,
+         "soldout": false
+        }
+       ]
+      }
+     ]
     }
    ],
    "options": []
