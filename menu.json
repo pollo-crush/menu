@@ -253,7 +253,30 @@
        "img": "img/salchicrush.jpg",
        "soldout": false,
        "hide": false,
-       "options": []
+       "options": [
+        {
+         "name": "Tamaño",
+         "type": "single",
+         "required": true,
+         "choices": [
+          {
+           "n": "Pequeño",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Mediano",
+           "extra": 5500,
+           "soldout": false
+          },
+          {
+           "n": "Grande",
+           "extra": 15500,
+           "soldout": false
+          }
+         ]
+        }
+       ]
       },
       {
        "n": "Mini Crush",
@@ -263,7 +286,30 @@
        "img": "img/mini-crush.jpg",
        "soldout": false,
        "hide": false,
-       "options": []
+       "options": [
+        {
+         "name": "Tamaño",
+         "type": "single",
+         "required": true,
+         "choices": [
+          {
+           "n": "Pequeño",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Mediano",
+           "extra": 72000,
+           "soldout": false
+          },
+          {
+           "n": "Grande",
+           "extra": 17200,
+           "soldout": false
+          }
+         ]
+        }
+       ]
       }
      ],
      "options": []
@@ -544,7 +590,30 @@
      "img": "img/salchicrush.jpg",
      "soldout": false,
      "hide": false,
-     "options": []
+     "options": [
+      {
+       "name": "Tamaño",
+       "type": "single",
+       "required": true,
+       "choices": [
+        {
+         "n": "Pequeño",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Mediano",
+         "extra": 5500,
+         "soldout": false
+        },
+        {
+         "n": "Grande",
+         "extra": 15500,
+         "soldout": false
+        }
+       ]
+      }
+     ]
     },
     {
      "n": "Mini Crush",
@@ -554,7 +623,30 @@
      "img": "img/mini-crush.jpg",
      "soldout": false,
      "hide": false,
-     "options": []
+     "options": [
+      {
+       "name": "Tamaño",
+       "type": "single",
+       "required": true,
+       "choices": [
+        {
+         "n": "Pequeño",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Mediano",
+         "extra": 72000,
+         "soldout": false
+        },
+        {
+         "n": "Grande",
+         "extra": 17200,
+         "soldout": false
+        }
+       ]
+      }
+     ]
     }
    ],
    "options": []
