@@ -177,7 +177,36 @@
        "img": "img/combo-pareja-alas-mxao4td61.jpg",
        "soldout": false,
        "hide": false,
-       "options": []
+       "options": [
+        {
+         "name": "Presa extra",
+         "type": "multi",
+         "required": false,
+         "choices": [
+          {
+           "n": "Muslo",
+           "extra": 4200,
+           "soldout": false
+          },
+          {
+           "n": "Ala",
+           "extra": 4700,
+           "soldout": false
+          },
+          {
+           "n": "Contramuslo",
+           "extra": 5900,
+           "soldout": false
+          },
+          {
+           "n": "Pechuga",
+           "extra": 7500,
+           "soldout": false
+          }
+         ],
+         "max": 10
+        }
+       ]
       },
       {
        "n": "Combo pareja muslos",
@@ -209,7 +238,7 @@
            "soldout": false
           },
           {
-           "n": "Pechu",
+           "n": "Pechuga",
            "extra": 0,
            "soldout": false
           }
@@ -578,7 +607,36 @@
      "img": "img/combo-pareja-alas-mxao4td61.jpg",
      "soldout": false,
      "hide": false,
-     "options": []
+     "options": [
+      {
+       "name": "Presa extra",
+       "type": "multi",
+       "required": false,
+       "choices": [
+        {
+         "n": "Muslo",
+         "extra": 4200,
+         "soldout": false
+        },
+        {
+         "n": "Ala",
+         "extra": 4700,
+         "soldout": false
+        },
+        {
+         "n": "Contramuslo",
+         "extra": 5900,
+         "soldout": false
+        },
+        {
+         "n": "Pechuga",
+         "extra": 7500,
+         "soldout": false
+        }
+       ],
+       "max": 10
+      }
+     ]
     },
     {
      "n": "Combo pareja muslos",
@@ -610,7 +668,7 @@
          "soldout": false
         },
         {
-         "n": "Pechu",
+         "n": "Pechuga",
          "extra": 0,
          "soldout": false
         }
