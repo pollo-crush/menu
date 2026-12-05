@@ -339,8 +339,8 @@
       {
        "n": "Mini Crush",
        "d": "175 g de papa a la francesa + trocitos de pechuga broaster completa + miel + tomate",
-       "p": 12800,
-       "old": 0,
+       "p": 12000,
+       "old": 12800,
        "img": "img/mini-crush.jpg",
        "soldout": false,
        "hide": false,
@@ -363,6 +363,44 @@
           {
            "n": "Grande",
            "extra": 17200,
+           "soldout": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": "Super Crush",
+       "d": "",
+       "p": 21800,
+       "old": 0,
+       "img": "img/super-crush-mxatl50d0.jpg",
+       "soldout": false,
+       "hide": false,
+       "options": []
+      },
+      {
+       "n": "Snacks Crush ",
+       "d": "",
+       "p": 16000,
+       "old": 0,
+       "img": "img/snacks-crush-mxatl50e1.jpg",
+       "soldout": false,
+       "hide": false,
+       "options": [
+        {
+         "name": "Tamaño",
+         "type": "single",
+         "required": false,
+         "choices": [
+          {
+           "n": "Pequeño",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Mediano",
+           "extra": 4000,
            "soldout": false
           }
          ]
@@ -545,6 +583,16 @@
        "p": 4000,
        "old": 0,
        "img": "img/porcion-de-papas-a-la-francesa.jpg",
+       "soldout": false,
+       "hide": false,
+       "options": []
+      },
+      {
+       "n": "Papas al vapor",
+       "d": "2 papas",
+       "p": 1000,
+       "old": 0,
+       "img": "img/papas-al-vapor-mxatl50f2.jpg",
        "soldout": false,
        "hide": false,
        "options": []
@@ -769,8 +817,8 @@
     {
      "n": "Mini Crush",
      "d": "175 g de papa a la francesa + trocitos de pechuga broaster completa + miel + tomate",
-     "p": 12800,
-     "old": 0,
+     "p": 12000,
+     "old": 12800,
      "img": "img/mini-crush.jpg",
      "soldout": false,
      "hide": false,
@@ -793,6 +841,44 @@
         {
          "n": "Grande",
          "extra": 17200,
+         "soldout": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "n": "Super Crush",
+     "d": "",
+     "p": 21800,
+     "old": 0,
+     "img": "img/super-crush-mxatl50d0.jpg",
+     "soldout": false,
+     "hide": false,
+     "options": []
+    },
+    {
+     "n": "Snacks Crush ",
+     "d": "",
+     "p": 16000,
+     "old": 0,
+     "img": "img/snacks-crush-mxatl50e1.jpg",
+     "soldout": false,
+     "hide": false,
+     "options": [
+      {
+       "name": "Tamaño",
+       "type": "single",
+       "required": false,
+       "choices": [
+        {
+         "n": "Pequeño",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Mediano",
+         "extra": 4000,
          "soldout": false
         }
        ]
@@ -975,6 +1061,16 @@
      "p": 4000,
      "old": 0,
      "img": "img/porcion-de-papas-a-la-francesa.jpg",
+     "soldout": false,
+     "hide": false,
+     "options": []
+    },
+    {
+     "n": "Papas al vapor",
+     "d": "2 papas",
+     "p": 1000,
+     "old": 0,
+     "img": "img/papas-al-vapor-mxatl50f2.jpg",
      "soldout": false,
      "hide": false,
      "options": []
