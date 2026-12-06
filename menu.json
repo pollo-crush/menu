@@ -315,7 +315,7 @@
         {
          "name": "Tamaño",
          "type": "single",
-         "required": true,
+         "required": false,
          "choices": [
           {
            "n": "Pequeño",
@@ -348,7 +348,7 @@
         {
          "name": "Tamaño",
          "type": "single",
-         "required": true,
+         "required": false,
          "choices": [
           {
            "n": "Pequeño",
@@ -793,7 +793,7 @@
       {
        "name": "Tamaño",
        "type": "single",
-       "required": true,
+       "required": false,
        "choices": [
         {
          "n": "Pequeño",
@@ -826,7 +826,7 @@
       {
        "name": "Tamaño",
        "type": "single",
-       "required": true,
+       "required": false,
        "choices": [
         {
          "n": "Pequeño",
