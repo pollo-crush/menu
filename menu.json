@@ -36,7 +36,7 @@
      "w": false
     },
     {
-     "n": "10% de descuento",
+     "n": "10% de descuento ",
      "c": 10,
      "w": true
     },
@@ -54,6 +54,11 @@
      "n": "¡Casi! Vuelve mañana",
      "c": 20,
      "w": false
+    },
+    {
+     "n": "5 % de descuento por compras superiores a 25k",
+     "c": 10,
+     "w": true
     }
    ]
   },
@@ -92,7 +97,7 @@
       "w": false
      },
      {
-      "n": "10% de descuento",
+      "n": "10% de descuento ",
       "c": 10,
       "w": true
      },
@@ -110,6 +115,11 @@
       "n": "¡Casi! Vuelve mañana",
       "c": 20,
       "w": false
+     },
+     {
+      "n": "5 % de descuento por compras superiores a 25k",
+      "c": 10,
+      "w": true
      }
     ]
    },
