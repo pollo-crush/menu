@@ -320,8 +320,8 @@
       {
        "n": "Alitas en salsa BBQ",
        "d": "",
-       "p": 12000,
-       "old": 0,
+       "p": 11300,
+       "old": 12000,
        "img": "img/alitas-en-salsa-bbq-mxdnhyl20.jpg",
        "soldout": false,
        "hide": false,
@@ -337,13 +337,13 @@
            "soldout": false
           },
           {
-           "n": "Mediano x6",
+           "n": "Mediano x7",
            "extra": 8000,
            "soldout": false
           },
           {
            "n": "Grande x12",
-           "extra": 35000,
+           "extra": 33900,
            "soldout": false
           }
          ]
@@ -841,8 +841,8 @@
     {
      "n": "Alitas en salsa BBQ",
      "d": "",
-     "p": 12000,
-     "old": 0,
+     "p": 11300,
+     "old": 12000,
      "img": "img/alitas-en-salsa-bbq-mxdnhyl20.jpg",
      "soldout": false,
      "hide": false,
@@ -858,13 +858,13 @@
          "soldout": false
         },
         {
-         "n": "Mediano x6",
+         "n": "Mediano x7",
          "extra": 8000,
          "soldout": false
         },
         {
          "n": "Grande x12",
-         "extra": 35000,
+         "extra": 33900,
          "soldout": false
         }
        ]
