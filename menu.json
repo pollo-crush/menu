@@ -321,9 +321,9 @@
        "n": "Alitas en salsa BBQ",
        "d": "",
        "p": 11300,
-       "old": 12000,
+       "old": 0,
        "img": "img/alitas-en-salsa-bbq-mxdnhyl20.jpg",
-       "soldout": false,
+       "soldout": true,
        "hide": false,
        "options": [
         {
@@ -842,9 +842,9 @@
      "n": "Alitas en salsa BBQ",
      "d": "",
      "p": 11300,
-     "old": 12000,
+     "old": 0,
      "img": "img/alitas-en-salsa-bbq-mxdnhyl20.jpg",
-     "soldout": false,
+     "soldout": true,
      "hide": false,
      "options": [
       {
