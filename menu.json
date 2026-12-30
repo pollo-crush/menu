@@ -541,45 +541,14 @@
        ]
       },
       {
-       "n": "Jugo Hit 500 ml",
+       "n": "Jugo Hit 500 ml tropical ",
        "d": "",
        "p": 3700,
        "old": 4000,
        "img": "img/jugo-hit-500-ml-mxanv55w2.jpg",
        "soldout": false,
        "hide": false,
-       "options": [
-        {
-         "id": "sabor",
-         "name": "Sabor",
-         "type": "single",
-         "required": true,
-         "min": 1,
-         "max": 1,
-         "choices": [
-          {
-           "n": "Mango",
-           "extra": 0,
-           "soldout": false
-          },
-          {
-           "n": "Mora",
-           "extra": 0,
-           "soldout": false
-          },
-          {
-           "n": "Tropical",
-           "extra": 0,
-           "soldout": false
-          },
-          {
-           "n": "Piña naranja",
-           "extra": 0,
-           "soldout": false
-          }
-         ]
-        }
-       ]
+       "options": []
       },
       {
        "n": "Postobon 250ml",
@@ -1062,45 +1031,14 @@
      ]
     },
     {
-     "n": "Jugo Hit 500 ml",
+     "n": "Jugo Hit 500 ml tropical ",
      "d": "",
      "p": 3700,
      "old": 4000,
      "img": "img/jugo-hit-500-ml-mxanv55w2.jpg",
      "soldout": false,
      "hide": false,
-     "options": [
-      {
-       "id": "sabor",
-       "name": "Sabor",
-       "type": "single",
-       "required": true,
-       "min": 1,
-       "max": 1,
-       "choices": [
-        {
-         "n": "Mango",
-         "extra": 0,
-         "soldout": false
-        },
-        {
-         "n": "Mora",
-         "extra": 0,
-         "soldout": false
-        },
-        {
-         "n": "Tropical",
-         "extra": 0,
-         "soldout": false
-        },
-        {
-         "n": "Piña naranja",
-         "extra": 0,
-         "soldout": false
-        }
-       ]
-      }
-     ]
+     "options": []
     },
     {
      "n": "Postobon 250ml",
