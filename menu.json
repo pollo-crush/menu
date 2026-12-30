@@ -615,7 +615,7 @@
        "p": 1000,
        "old": 0,
        "img": "img/papas-al-vapor-mxatl50f2.jpg",
-       "soldout": false,
+       "soldout": true,
        "hide": false,
        "options": []
       }
@@ -1105,7 +1105,7 @@
      "p": 1000,
      "old": 0,
      "img": "img/papas-al-vapor-mxatl50f2.jpg",
-     "soldout": false,
+     "soldout": true,
      "hide": false,
      "options": []
     }
